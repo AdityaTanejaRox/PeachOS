@@ -1,0 +1,12 @@
+*.bin
+*.o
+*.out
+*.img
+build/
+out/
+*.o
+*.bin
+*.img
+*.iso
+*.elf
+*.log
